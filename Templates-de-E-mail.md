@@ -27,7 +27,7 @@ Para preenchimento desses campos deve-se seguir a formatação em jinja (${objec
 
 Inline image 2
 
-Ação de envio de e-mail:
+# Ação de envio de e-mail:
 As ações descritas acima apenas criam um e-mail utilizando um template pré-definido. A Ação que envia os e-mails pelo servidor até o destinatário é a "Fetchmail Service", e ela deve constar como "Ativa" (flag no campo "Ativo"). Caso isso não ocorra, os e-mails ficaram dispostos na fila de E-mails (para verificar a fila de e-mail, seguir para Configurações > Técnico > E-mail > E-mails.
 Nessa fila é possível verificar o e-mail, forçar o envio e até altera-lo antes do envio (lembrando que os e-mails que são criados baseados em templates são excluídos automaticamente quando enviados devido a esta opção estar marcada no próprio template).
 
