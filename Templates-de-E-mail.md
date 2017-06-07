@@ -14,7 +14,7 @@ Verificar qual a ação agendada que se quer alterar ou consultar(Nesse caso é 
 Ao abrir o registro, é possível verificar todas as informações referentes à esta ação e editar algumas informações, como por exemplo se ela está ativa ou não (quando ativada, ela vai realizar a ação cada vez que o período setado for atingido).
 Também é possível "rodar" a tarefa manualmente usando o botão "Rodar Manualmente".
 
-[!myimage](https://www.google.com.br/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwiVt4yFsqzUAhVJQ5AKHXO3BEYQjRwIBw&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FNatalie_Dormer&psig=AFQjCNHaTa6S0h8bPTtF6qQLCy1_QFpVRQ&ust=1496947467224133)
+![myimage](https://www.google.com.br/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwiVt4yFsqzUAhVJQ5AKHXO3BEYQjRwIBw&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FNatalie_Dormer&psig=AFQjCNHaTa6S0h8bPTtF6qQLCy1_QFpVRQ&ust=1496947467224133)
 
 # Templates:
 
